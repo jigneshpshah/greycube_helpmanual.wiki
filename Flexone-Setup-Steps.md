@@ -15,3 +15,5 @@ https://frappe.io/docs/user/en/bench/guides/settings-limits
 
 7) `bench --site subdomain.flexsofts.com install-app flexone`
 
+8) Setup Mailgun for detault sending email
+https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sending-Email-from-ERPNext
