@@ -11,8 +11,12 @@ https://frappe.io/docs/user/en/bench/guides/settings-limits
 5) `bench setup nginx`
 6) `sudo service nginx reload`
 
-**After running wizard**
+***
 
+### **After running wizard**
+
+
+***
 7) `bench --site subdomain.flexsofts.com install-app flexone`
 
 8) Setup Mailgun for detault sending email
