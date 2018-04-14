@@ -4,6 +4,9 @@ New site steps
 
 2) Keep ready MySql and Administrator password ready
 
+**subdomain needs to be replaced with the desired name**
+
+
 3) `bench new-site subdomain.flexsofts.com`
 
 4) `bench --site subdomain.flexsofts.com install-app erpnext`
