@@ -13,6 +13,8 @@ New site steps
 
 5) Set Limits.These restrictions are set in the `site_config.json` file inside the site's folder.
 https://frappe.io/docs/user/en/bench/guides/settings-limits
+`bench --site [sitename] set-limits --limit [limit] [value] --limit [limit-2] [value-2]`
+`bench --site site1.local set-limit users 5`
 
 6) `bench setup nginx`
 7) `sudo service nginx reload`
