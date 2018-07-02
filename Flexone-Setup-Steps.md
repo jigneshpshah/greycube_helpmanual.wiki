@@ -32,6 +32,8 @@ https://frappe.io/docs/user/en/bench/guides/settings-limits
 9) Setup Mailgun for detault sending email
 https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sending-Email-from-ERPNext
 
+10) Check Weekly Email Digest set with company name and check dashboard for no error.
+
 10) Cheklist
 * ERPNext Installed
 * Limit Set
