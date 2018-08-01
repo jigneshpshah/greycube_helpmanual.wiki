@@ -6,8 +6,8 @@ In Port based multi tenancy the site which is set in use can be taken down.
 
 the path can be different , based on this path the condition is set to check if file exist
 
-2) 
-Go to 
+2) Go to
+ 
 `/home/frappe/frappe-bench/config`
 open nginx.conf
 
@@ -27,7 +27,7 @@ add if condition to check if the file is available as below raise error 503
 		`try_files /demo.flexone.com/public/$uri @webserver;`<br/>
 	`}`<br/>
 
-handle error 503 error by adding the below code
+3) handle error 503 error by adding the below code
 
 `error_page 503 /maintenance_on.html;`<br/>
 	`location = /maintenance_on.html {` <br/>
@@ -35,11 +35,11 @@ handle error 503 error by adding the below code
 	`}`
 
 
-run command
+4) run command
 
 `sudo service nginx restart`
 
-Check the current site 
+5) Check the current site 
 e.g.
  http://142.93.27.142:82/login#login
 it will be down, while all other sites will be up
