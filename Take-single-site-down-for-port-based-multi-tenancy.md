@@ -13,27 +13,25 @@ open nginx.conf
 
 go to 
 
-`location / {`
-		`try_files /demo.flexone.com/public/$uri @webserver;`
-	`}`
+`location / {`<br/>
+		`try_files /demo.flexone.com/public/$uri @webserver;`<br/>
+	`}`<br/>
 
 add if condition to check if the file is available as below raise error 503
 
-`location / {`
+`location / {` <br/>
+	`if (-f /home/frappe/frappe-bench/sites/site1.local/maintenance_on.html) {`<br/>
+            `return 503;`<br/>
+        `}`<br/>
+<br/>
+		`try_files /demo.flexone.com/public/$uri @webserver;`<br/>
+	`}`<br/>
 
-	`if (-f /home/frappe/frappe-bench/sites/site1.local/maintenance_on.html) {`
-            `return 503;`
-        `}`
+handle error 503 error by adding the below code
 
-		`try_files /demo.flexone.com/public/$uri @webserver;`
-	`}`
-
-
-handle error 503 error
-
-`error_page 503 /maintenance_on.html;`
-	`location = /maintenance_on.html {`
-		`root /home/frappe/frappe-bench/sites/site1.local;`
+`error_page 503 /maintenance_on.html;`<br/>
+	`location = /maintenance_on.html {` <br/>
+		`root /home/frappe/frappe-bench/sites/site1.local;`<br/>
 	`}`
 
 
