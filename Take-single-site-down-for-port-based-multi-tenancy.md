@@ -1,12 +1,14 @@
 In Port based multi tenancy the site which is set in use can be taken down.
 
 1) Add File maintenance_on.html at location
-/home/frappe/frappe-bench/sites/site1.local/maintenance_on.html
+
+`/home/frappe/frappe-bench/sites/site1.local/maintenance_on.html`
 
 the path can be different , based on this path the condition is set to check if file exist
 
 2) 
-Go to /home/frappe/frappe-bench/config
+Go to 
+`/home/frappe/frappe-bench/config`
 open nginx.conf
 
 go to 
@@ -28,6 +30,7 @@ add if condition to check if the file is available as below raise error 503
 
 
 handle error 503 error
+
 `error_page 503 /maintenance_on.html;`
 	`location = /maintenance_on.html {`
 		`root /home/frappe/frappe-bench/sites/site1.local;`
@@ -35,6 +38,7 @@ handle error 503 error
 
 
 run command
+
 `sudo service nginx restart`
 
 Check the current site 
