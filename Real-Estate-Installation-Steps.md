@@ -35,11 +35,13 @@ https://frappe.io/docs/user/en/bench/guides/settings-limits
 10) Setup Mailgun for detault sending email
 https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sending-Email-from-ERPNext
 
-11) Cheklist
+11) Email Alerts Notification Setup
+
+12) Cheklist
 * ERPNext Installed
 * Limit Set
 * Wizard Run
-* OriginTheme Installed
 * Real_Estate Installed
+* OriginTheme Installed
 * Mail Setup Done
 * Update Google Sheet
