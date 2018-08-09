@@ -37,7 +37,7 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
 
 11) Email Alerts Notification Setup
 
-12) Web Form Setup for Property Lead
+12) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
 
 13) Cheklist
 * ERPNext Installed
