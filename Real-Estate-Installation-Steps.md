@@ -37,7 +37,9 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
 
 11) Email Alerts Notification Setup
 
-12) Cheklist
+12) Web Form Setup for Property Lead
+
+13) Cheklist
 * ERPNext Installed
 * Limit Set
 * Wizard Run
