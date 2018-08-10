@@ -34,15 +34,8 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
 9) Create User under Agency Owner, Agency Staff Role
 
 10) Letterhead
-11) `bench --site subdomain.immovy.com install-app real_estate`
 
-12) `bench --site subdomain.immovy.com install-app origintheme`
-
-13) Email Alerts Notification Setup
-
-14) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
-
-15) Website Custom theme "Immovy" , add javascript in js section 
+11)Website Custom theme "Immovy" , add javascript in js section 
 
 `$(document).ready(function(){`
    `if( $("#page-login").height() > 0){`
@@ -50,7 +43,16 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
    `}`
 `});`
 
-16) Delete topbar options from website settings
+12) Delete topbar options from website settings
+
+
+13) `bench --site subdomain.immovy.com install-app real_estate`
+
+14) `bench --site subdomain.immovy.com install-app origintheme`
+
+15) Email Alerts Notification Setup
+
+16) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
 
 
 17) Cheklist
