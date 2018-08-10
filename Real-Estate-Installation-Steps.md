@@ -44,13 +44,16 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
    `}`
 `});`
 
-12) Delete topbar options from website settings
+12) Delete topbar options, disable singup (under More Information section) from website settings
 
-**Translation File Upload**
+13) **Translation File Upload**
 
-13) Attach Brand logo and set Branner from Image 
+14) Attach Brand logo and set Branner from Image 
 `<img src='/files/Immovy_logo_png8ef303.jpg' style='max-width: 150px;'>`
 , Set homepage = login , 
+
+15) attach backgroung image
+
 
 14) `bench --site subdomain.immovy.com install-app real_estate`
 
