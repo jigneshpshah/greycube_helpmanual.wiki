@@ -31,15 +31,18 @@ https://frappe.io/docs/user/en/bench/guides/settings-limits
 8) Setup Mailgun for detault sending email
 https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sending-Email-from-ERPNext
 
-9) `bench --site subdomain.immovy.com install-app real_estate`
+9) Create User under Agency Owner, Agency Staff Role
 
-10) `bench --site subdomain.immovy.com install-app origintheme`
+10) Letterhead
+11) `bench --site subdomain.immovy.com install-app real_estate`
 
-11) Email Alerts Notification Setup
+12) `bench --site subdomain.immovy.com install-app origintheme`
 
-12) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
+13) Email Alerts Notification Setup
 
-13) Website Custom theme "Immovy" , add javascript in js section 
+14) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
+
+15) Website Custom theme "Immovy" , add javascript in js section 
 
 `$(document).ready(function(){`
    `if( $("#page-login").height() > 0){`
@@ -47,11 +50,10 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
    `}`
 `});`
 
-14) Delete topbar options from website settings
+16) Delete topbar options from website settings
 
-15)
 
-16) Cheklist
+17) Cheklist
 * ERPNext Installed
 * Limit Set
 * Wizard Run
