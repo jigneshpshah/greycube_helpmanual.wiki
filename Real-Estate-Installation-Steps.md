@@ -39,6 +39,16 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
 
 12) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
 
+13) Website Custom theme "Immovy" , add javascript in js section 
+
+`$(document).ready(function(){`
+   `if( $("#page-login").height() > 0){`
+        `$('body').addClass('body_login');`
+   `}`
+`});`
+
+
+
 13) Cheklist
 * ERPNext Installed
 * Limit Set
