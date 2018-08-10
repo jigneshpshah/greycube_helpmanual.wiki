@@ -28,12 +28,12 @@ https://frappe.io/docs/user/en/bench/guides/settings-limits
 
 ***
 
-8) `bench --site subdomain.immovy.com install-app real_estate`
-
-9) `bench --site subdomain.immovy.com install-app origintheme`
-
-10) Setup Mailgun for detault sending email
+8) Setup Mailgun for detault sending email
 https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sending-Email-from-ERPNext
+
+9) `bench --site subdomain.immovy.com install-app real_estate`
+
+10) `bench --site subdomain.immovy.com install-app origintheme`
 
 11) Email Alerts Notification Setup
 
