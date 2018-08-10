@@ -33,7 +33,8 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
 
 9) Create User under Agency Owner, Agency Staff Role
 
-10) Letterhead
+10) Clear all Notifications & create Letterhead
+
 
 11)Website Custom theme "Immovy" , add javascript in js section 
 
