@@ -47,9 +47,11 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
    `}`
 `});`
 
+14) Delete topbar options from website settings
 
+15)
 
-13) Cheklist
+16) Cheklist
 * ERPNext Installed
 * Limit Set
 * Wizard Run
