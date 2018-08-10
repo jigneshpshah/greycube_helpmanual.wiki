@@ -46,14 +46,17 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
 
 12) Delete topbar options from website settings
 
+13) Attach Brand logo and set Branner from Image 
+`<img src='/files/Immovy_logo_png8ef303.jpg' style='max-width: 150px;'>`
+, Set homepage = login , 
 
-13) `bench --site subdomain.immovy.com install-app real_estate`
+14) `bench --site subdomain.immovy.com install-app real_estate`
 
-14) `bench --site subdomain.immovy.com install-app origintheme`
+15) `bench --site subdomain.immovy.com install-app origintheme`
 
-15) Email Alerts Notification Setup
+16) Email Alerts Notification Setup
 
-16) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
+17) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
 
 
 17) Cheklist
