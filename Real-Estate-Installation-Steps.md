@@ -2,6 +2,11 @@ New site steps
 
 1) Domain Name Server > Simple DNS Zone > Create A Record pointing to IP
 
+for FB feature , Add in FB App subdomain of immovy
+
+![Add in FB App subdomain of immovy](https://github.com/jigneshpshah/greycube_helpmanual/blob/master/projects/assets/Algeria%20Real%20Estate/FBAppDomain.jpeg)
+
+
 2) Keep ready MySql and Administrator password ready
 
 **subdomain needs to be replaced with the desired name**
