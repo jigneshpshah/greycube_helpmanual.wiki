@@ -58,25 +58,26 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
 , Set homepage = login , 
 ![Immovy Logo](https://github.com/jigneshpshah/greycube_helpmanual/blob/master/projects/assets/Algeria%20Real%20Estate/Immovy_logo_png8ef303.jpg)
 
-15) attach backgroung image
-
+15) attach background image in Theme
 ![Desk Background](https://github.com/jigneshpshah/greycube_helpmanual/blob/master/projects/assets/Algeria%20Real%20Estate/desk_bg_immovy.jpg)
 
+** Install Theme**
 
-14) `bench --site subdomain.immovy.com install-app real_estate`
+16) `bench --site subdomain.immovy.com install-app real_estate`
 
-15) `bench --site subdomain.immovy.com install-app origintheme`
+17) `bench --site subdomain.immovy.com install-app origintheme`
 
-16) Email Alerts Notification Setup
+18) Email Alerts Notification Setup copy from 
+https://demo.immovy.com/desk#List/Email%20Alert/List
 
-17) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
+19) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
 
 
-17) Cheklist
+20) Cheklist
 * ERPNext Installed
 * Limit Set
 * Wizard Run
 * Real_Estate Installed
-* OriginTheme Installed
+* Theme Installed
 * Mail Setup Done
 * Update Google Sheet
