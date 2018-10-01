@@ -72,8 +72,9 @@ https://demo.immovy.com/desk#List/Email%20Alert/List
 
 19) Real Estate Settings , Set Company Name, Phone, Email, Website and Visit Rate
 
+20) Custom Print Formats from demo instance
 
-20) Cheklist
+21) Cheklist
 * ERPNext Installed
 * Limit Set
 * Wizard Run
