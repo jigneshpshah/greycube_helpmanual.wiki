@@ -74,6 +74,8 @@ https://demo.immovy.com/desk#List/Email%20Alert/List
 
 20) Custom Print Formats from demo instance
 
+21) Verify Company abbreviation is set, required for Property Naming series
+
 21) Cheklist
 * ERPNext Installed
 * Limit Set
@@ -81,4 +83,7 @@ https://demo.immovy.com/desk#List/Email%20Alert/List
 * Real_Estate Installed
 * Theme Installed
 * Mail Setup Done
+* Email Alerts
+* Print Format
+* Verify Company Abbrevation
 * Update Google Sheet
