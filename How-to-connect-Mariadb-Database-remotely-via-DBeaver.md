@@ -46,4 +46,3 @@ Now the server is setup to listen to all IP addresses but individual IP needs to
 ![DBeaver SSH Tunnel Connection Details](https://github.com/jigneshpshah/greycube_helpmanual/blob/master/projects/assets/DBeaver%20Mariadb%20SSH%20Tunnel%20Settings.PNG)
 
 
-4. 
