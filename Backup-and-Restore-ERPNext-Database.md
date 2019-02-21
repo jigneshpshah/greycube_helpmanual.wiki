@@ -7,9 +7,14 @@ I did the below steps on target server
 3. Installed ERPNext
 4) run setup wizard logout
 5) do bench force restore.
+
  `bench --site sitename --force restore sitename_backup.sql`
+
 6) `bench --site sitename migrate`
+
 7) bench site set admin password (optional)
+
+`bench --site [sitename] set-admin-password [password]`
 
 Assumption :
 Both frappe and erpnext versions should be exactly same in both servers.
