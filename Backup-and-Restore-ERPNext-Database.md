@@ -7,7 +7,7 @@ I did the below steps on target server
 3. Installed ERPNext
 4) run setup wizard logout
 5) do bench force restore.
- `run bench --site sitename --force restore sitename_backup.sql`
+ `bench --site sitename --force restore sitename_backup.sql`
 6) `bench --site sitename migrate`
 7) bench site set admin password (optional)
 
