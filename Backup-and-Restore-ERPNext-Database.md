@@ -5,8 +5,11 @@ I did the below steps on target server
 1. Uploaded the sitename_backup.sql file to frappe-bench folder
 2. Created a new site ( with different name from the source, as i want to change the sitename/ URL )
 3. Installed ERPNext
-4) run setup wizard logout
-4.1) Install custom app . Optional ( if there are any custom app installed on source db , install the app on the target site)
+
+4. run setup wizard logout
+
+4.1 Install custom app . Optional ( if there are any custom app installed on source db , install the app on the target site)
+
 5) do bench force restore.
 
  `bench --site sitename --force restore sitename_backup.sql`
