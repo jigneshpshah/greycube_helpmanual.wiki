@@ -18,3 +18,14 @@ _**usr: frappe**_
 wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
 
 sudo python install.py --production
+
+For v11
+
+1) 
+`sudo chown -R $USER:$GROUP ~/.npm`
+
+`sudo chown -R $USER:$GROUP ~/.config`
+
+2) ` sudo npm install -g yarn`
+
+3) sudo python install.py --production
