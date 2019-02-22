@@ -29,3 +29,13 @@ For v11
 2) ` sudo npm install -g yarn`
 
 3) sudo python install.py --production
+
+npm install chalk ( if required)
+
+4) bench setup requirements
+
+5) bench build
+
+bench restart
+
+6) 
