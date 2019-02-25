@@ -19,7 +19,12 @@ wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
 
 sudo python install.py --production
 
+***
+
+***
+
 For v11
+
 
 1) 
 `sudo chown -R $USER:$GROUP ~/.npm`
@@ -39,3 +44,10 @@ npm install chalk ( if required)
 bench restart
 
 6) 
+
+***
+### To Install Specific Branch Version e.g. 10
+
+If you’re using the easy install script, you can add the --frappe-branch v10.x.x argument and --erpnext-branch v10.x.x argument like so:
+
+`sudo python install.py --production --user frappe --frappe-branch v10.x.x --erpnext-branch v10.x.x`
