@@ -46,6 +46,12 @@ bench restart
 6) 
 
 ***
+### To Install sudo on Scaleway
+`apt-install sudo`
+
+	Install sudo with option Y
+
+***
 ### To Install Specific Branch Version e.g. 10
 
 If you’re using the easy install script, you can add the --frappe-branch v10.x.x argument and --erpnext-branch v10.x.x argument like so:
