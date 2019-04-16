@@ -8,7 +8,9 @@ I did the below steps on target server
 
 4. run setup wizard logout
 
-4.1 Install custom app . Optional ( if there are any custom app installed on source db , install the app on the target site)
+4.1 Check if the global default for the instance are set correctly.
+
+4.2 Install custom app . Optional ( if there are any custom app installed on source db , install the app on the target site)
 
 5) do bench force restore.
 
