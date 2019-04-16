@@ -6,6 +6,7 @@ New site steps
 
 **subdomain needs to be replaced with the desired name**
 
+#### ping google.com to check if the server has contact with the outside world
 
 3) `bench new-site subdomain.flexsofts.com`
 
