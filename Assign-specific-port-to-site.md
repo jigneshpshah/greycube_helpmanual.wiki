@@ -6,6 +6,3 @@ If you are running setup on gunicorn then use
 
 
 
-else
-
-`bench --site site_name serve --port port_number`
