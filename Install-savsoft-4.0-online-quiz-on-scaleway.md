@@ -6,7 +6,7 @@
 5. If unable to login after successful installation
  please check folder /application/libraries/ 
 is it have file named 'rename_to_Session_if_session_not_work.php' if yes, then rename it to Session.php
-
+https://savsoftquiz.com/forum/thread-4157.html?highlight=login
 
 ### Few useful links
 https://stackoverflow.com/questions/48001569/phpmyadmin-count-parameter-must-be-an-array-or-an-object-that-implements-co
