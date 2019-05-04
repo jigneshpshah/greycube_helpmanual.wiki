@@ -1,6 +1,3 @@
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
-nvm --version
-nvm install 8.2.1
 
 _**usr: root**_
 
@@ -27,7 +24,14 @@ sudo python install.py --production
 ***
 
 ### For v11
+===
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
 
+nvm --version
+
+nvm install 8.2.1
+
+====
 
 1) 
 `sudo chown -R $USER:$GROUP ~/.npm`
