@@ -27,9 +27,15 @@ sudo python install.py --production
 ===
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
 
+restart terminal
+
 nvm --version
 
 nvm install 8.2.1
+
+bench setup requirements
+
+bench build
 
 ====
 
