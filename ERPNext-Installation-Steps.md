@@ -1,3 +1,6 @@
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+nvm --version
+nvm install 8.2.1
 
 _**usr: root**_
 
