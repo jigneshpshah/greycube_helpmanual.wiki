@@ -19,6 +19,15 @@ wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py
 
 sudo python install.py --production
 
+bench setup backups
+
+for SSL must
+
+$ sudo apt install libssl1.0-dev
+
+
+
+
 ***
 
 ***
