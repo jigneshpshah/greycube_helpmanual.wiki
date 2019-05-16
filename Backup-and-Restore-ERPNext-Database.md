@@ -3,9 +3,32 @@ After downloading .sql backup file from the source server
 I did the below steps on target server
 
 1. Uploaded the sitename_backup.sql file to frappe-bench folder
+
 2. Created a new site ( with different name from the source, as i want to change the sitename/ URL )
+
+`bench new-site [sitename] --db-name [dbname]`
+
 3. Installed ERPNext
 
+4. Install all custom apps . Optional ( if there are any custom app installed on source db , install the app on the target site)
+
+5. Restore db through the below command 
+
+`mysql -u root -p --database=dbname < sitename_backup.sql`
+
+6. bench --site [sitename] migrate
+
+7. bench site set admin password (optional)
+
+`bench --site [sitename] set-admin-password [password]`
+
+8. `bench setup nginx`
+
+9. `sudo service nginx reload`
+
+
+
+============================================================
 4. run setup wizard logout
 
 4.1 Check if the global default for the instance are set correctly.
