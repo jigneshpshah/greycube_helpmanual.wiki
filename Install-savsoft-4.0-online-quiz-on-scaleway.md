@@ -1,4 +1,7 @@
+##### Create Server from LEMP Image
+
 1. Upload all content of savsoftquiz_v4.0_advance-master , directly to my_website folder
+
 2.  http://YOUR_DOMAIN_NAME/index.php/install/ 
 3. Correct the errors , like making Set 777 (writeable) permission to folders photo, xls, upload, application\logs  and the files listed e.g. config.php , sq_config.php
 4. login to phpmyadmin and create database, which you intend to have while doing installation. 
