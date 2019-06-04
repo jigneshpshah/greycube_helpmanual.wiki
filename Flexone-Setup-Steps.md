@@ -41,4 +41,5 @@ https://github.com/jigneshpshah/greycube_helpmanual/wiki/Mailgun-Setup-for-sendi
 * Wizard Run
 * Flexone Installed
 * Mail Setup Done
+* Disable Marketplace
 * Update Google Sheet
