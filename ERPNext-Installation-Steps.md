@@ -69,7 +69,7 @@ bench restart
 
 ***
 ### To Install sudo on Scaleway
-`apt-install sudo`
+`apt install sudo`
 
 	Install sudo with option Y
 
