@@ -1,9 +1,13 @@
 1. Go to `app/<app_name>` folder
 2. execute command `git pull` , 
+
 if there are local changes to be ignored
-git reset --hard
-git clean -f ( to remove untracked local files)
-git pull
+
+`git reset --hard`
+
+`git clean -f` ( to remove untracked local files)
+
+`git pull`
 
 [Refere](https://stackoverflow.com/questions/4157189/git-pull-while-ignoring-local-changes)  
 
