@@ -79,3 +79,8 @@ bench restart
 If you’re using the easy install script, you can add the --frappe-branch v10.x.x argument and --erpnext-branch v10.x.x argument like so:
 
 `sudo python install.py --production --user frappe --frappe-branch v10.x.x --erpnext-branch v10.x.x`
+
+
+================
+To update Yarn Package
+curl --compressed -o- -L https://yarnpkg.com/install.sh | bash 
