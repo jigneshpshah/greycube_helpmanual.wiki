@@ -1,0 +1,70 @@
+
+_**usr: root**_
+
+sudo apt-get update
+
+sudo apt-get install python-minimal
+
+sudo apt-get install build-essential python-setuptools
+
+### install [Python 3.7](https://linuxize.com/post/how-to-install-python-3-7-on-ubuntu-18-04/)
+
+
+Start by updating the packages list and installing the prerequisites:
+
+`sudo apt update`
+`sudo apt install software-properties-common`
+
+Next, add the deadsnakes PPA to your sources list:
+
+`sudo add-apt-repository ppa:deadsnakes/ppa`
+
+When prompted press Enter to continue:
+
+`sudo apt install python3.7`
+
+`python3.7 --version`
+
+
+**add frappe user**
+
+`sudo adduser frappe`
+
+`sudo usermod -aG sudo frappe`
+
+`su - frappe`
+
+_**usr: frappe**_
+
+`wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py`
+
+`sudo python3.7 install.py --production`
+
+`bench setup backups`
+
+for SSL must
+
+$ sudo apt install libssl1.0-dev
+
+
+#### Performance Tuning
+
+1. Increase Gunicorn Worker Process
+
+Recommended max = 2* No of Cores + 1
+e.g. for 2 vCPU  = 4 /5
+`go to sites folder`
+`nano common_site_config.json`
+
+"gunicorn_workers" : 4 
+
+2. Increase Database RAM to 70% of the server RAM
+
+`cd /etc/mysql/`
+
+`sudo nano my.cnf`
+
+change 
+innodb_buffer_pool_size = 1G
+
+
