@@ -11,7 +11,8 @@ cd frappe &  cd erpnext
 
 `bench switch-to-branch version-11 erpnext`
 
-
+`bench update --patch `
+OR 
 `bench --site site1.local migrate`
 
 `bench clear-cache`
