@@ -58,6 +58,10 @@ e.g. for 2 vCPU  = 4 /5
 
 "gunicorn_workers" : 4 
 
+bench setup supervisor
+sudo supervisorctl reread
+sudo supervisorctl update
+
 2. Increase Database RAM to 70% of the server RAM
 
 `cd /etc/mysql/`
