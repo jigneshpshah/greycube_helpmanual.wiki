@@ -16,6 +16,13 @@ I did the below steps on target server
 
 `mysql -u root -p --database=dbname < sitename_backup.sql`
 
+To extract public / private files
+
+`tar xvf private_files.tar -C sites/`
+
+`tar xvf publicfiles.tar -C sites/`
+
+
 6. bench --site [sitename] migrate
 
 7. bench site set admin password (optional)
