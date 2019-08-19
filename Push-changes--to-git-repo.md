@@ -1,8 +1,7 @@
-if  new files added
-`git add `
+To add all changes
+`git add . `
 
-else
-`git commit -a -m "message comment for the changes done"`
+`git commit -m "message comment for the changes done"`
 
 `git push upstream <branch name> `
 
