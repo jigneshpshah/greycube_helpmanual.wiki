@@ -39,7 +39,7 @@ _**usr: frappe**_
 
 `wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py`
 
-`sudo python3.7 install.py --production`
+`sudo python install.py --production`
 
 `bench setup backups`
 
