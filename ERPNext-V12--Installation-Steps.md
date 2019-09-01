@@ -43,6 +43,8 @@ _**usr: frappe**_
 
 `bench setup backups`
 
+`bench --site sitename enable-scheduler`
+
 for SSL must
 
 $ sudo apt install libssl1.0-dev
