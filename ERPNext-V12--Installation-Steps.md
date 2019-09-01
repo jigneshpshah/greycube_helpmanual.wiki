@@ -13,6 +13,7 @@ sudo apt-get install build-essential python-setuptools
 Start by updating the packages list and installing the prerequisites:
 
 `sudo apt update`
+
 `sudo apt install software-properties-common`
 
 Next, add the deadsnakes PPA to your sources list:
