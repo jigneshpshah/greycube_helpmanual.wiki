@@ -13,10 +13,14 @@ if there are local changes to be ignored
 
 3. Go to bench folder
 4. `bench setup requirements`
+
+### if json changes migrate is necessary else not
+
 5. execute command for the site where app is installed
  `bench --site [sitename] migrate`
 else for all instance
  `bench migrate`
 
+### if only js,py changes
 6. execute command `bench build`
 7. if on production run `bench restart`
