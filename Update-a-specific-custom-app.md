@@ -24,3 +24,9 @@ else for all instance
 ### if only js,py changes
 6. execute command `bench build`
 7. if on production run `bench restart`
+
+#### if .pyc doesn't changes 
+
+`python3 -m py_comile {filepath}`
+
+`python3 -m compileall {app_directory_path}`
