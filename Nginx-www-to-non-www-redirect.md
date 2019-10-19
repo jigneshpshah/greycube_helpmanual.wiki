@@ -49,10 +49,13 @@ put this as the  first server block in nginx.conf file
 
 ================================================
 
-server {
-		listen 80;
-		server_name	www.domain.com;
-		return 301 https://domain.com;
+`server {`
 		
-	}
+                `listen 80;`
+
+		`server_name	www.domain.com;`
+
+		`return 301 https://domain.com;`
+		
+	`}`
 ================================
