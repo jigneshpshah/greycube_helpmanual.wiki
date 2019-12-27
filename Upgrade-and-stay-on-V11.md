@@ -28,3 +28,12 @@ after that
 `bench build`
 
 `bench restart`
+
+ALSO upgrade bench to Python 3
+
+`sudo apt-get install python3-dev`
+
+`bench migrate-env python3`
+
+
+
