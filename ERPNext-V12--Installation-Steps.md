@@ -39,7 +39,7 @@ _**usr: frappe**_
 
 `wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py`
 
-`sudo python install.py --production`
+`sudo python3 install.py --production`
 
 `bench setup backups`
 
@@ -49,6 +49,18 @@ for SSL must
 
 $ sudo apt install libssl1.0-dev
 
+### redis server contabo issue
+
+try to edit the redis.conf
+
+`sudo nano /etc/redis/redis.conf`
+
+try to find bind 127.0.0.1 ::1 change it to bind 127.0.0.1
+save and exit
+
+`sudo systemctl restart redis-server`
+
+`sudo systemctl status redis-server`
 
 #### Performance Tuning
 
@@ -76,6 +88,11 @@ e.g. for 2 vCPU  = 4 /5
 change 
 innodb_buffer_pool_size = 1G
 
+## useful links
+
+https://discuss.erpnext.com/t/error-on-erpnext-ubuntu-18-04-lts-installation/54961/54?u=jignesh_shah
+
+https://discuss.erpnext.com/t/error-on-erpnext-ubuntu-18-04-lts-installation/54961/31?u=jignesh_shah
 
 #### Install Yarn
 
