@@ -1,3 +1,27 @@
+option 1 : 
+
+
+`apt-get install python3-minimal build-essential python3-setuptools`
+
+`adduser frappe`
+
+`usermod -aG sudo frappe`
+
+`su - frappe`
+
+`wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py`
+
+`export LC_ALL=C.UTF-8`
+
+`sudo python3 install.py`
+
+`cd frappe-bench/`
+
+`sudo bench setup production frappe`
+
+`bench restart`
+
+option 2
 
 _**usr: root**_
 
