@@ -22,6 +22,27 @@ Options value
 	use_insecure_cipher> 2
 	disable_hashcheck> false
 
+
+will look like this
+
+`[greycube_backup_server]`
+
+`type = sftp`
+
+`host = XX.123.123.223`
+
+`user = greycube_backup_user`
+
+`pass = *** ENCRYPTED ***`
+
+`key_file_pass = *** ENCRYPTED ***`
+
+`key_use_agent = false`
+
+`use_insecure_cipher = true`
+
+`disable_hashcheck = false`
+
 Check if rclone config smoothly by listing directory of remote server
 * rclone ls greycube_backup_server:
 
