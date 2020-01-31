@@ -43,6 +43,8 @@ will look like this
 
 `disable_hashcheck = false`
 
+Quit and from terminal 
+
 Check if rclone config smoothly by listing directory of remote server
 * rclone ls greycube_backup_server:
 
