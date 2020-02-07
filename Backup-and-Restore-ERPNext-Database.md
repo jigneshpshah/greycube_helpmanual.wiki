@@ -58,3 +58,5 @@ OR
 target server should be ahead of source server.
 
 Refer Link : https://discuss.erpnext.com/t/restore-from-backup-skip-setup-wizard-keep-customization-verify-db-records/43588/3?u=jignesh_shah
+
+https://discuss.erpnext.com/t/how-to-restore-a-database-from-a-backup-bench-backup-bench-restore/41783/2
