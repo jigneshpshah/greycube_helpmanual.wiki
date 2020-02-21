@@ -13,6 +13,8 @@ option 1 :
 
 `export LC_ALL=C.UTF-8`
 
+`export LANG=C.UTF-8`
+
 `sudo python3 install.py`
 
 `cd frappe-bench/`
