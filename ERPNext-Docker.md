@@ -38,8 +38,11 @@ LETSENCRYPT_EMAIL=letsencryptemail@gmail.com
 ```
 ### Deployment for production
 
-### Install docker
-
+### Install docker [more info](https://stackoverflow.com/questions/30379381/docker-command-not-found-even-though-installed-with-apt-get)
+```sh
+sudo curl -sSL https://get.docker.com/ | sh
+sudo usermod -aG docker frappe
+```
 
 ### Install docker-compose [more info](https://docs.docker.com/compose/install/)
 ```sh
@@ -65,3 +68,13 @@ cp .env.sample .env
 ./start.sh
 ```
 
+ERPNext Start 
+
+```sh
+docker-compose \
+    --project-name <project-name> \
+    -f installation/docker-compose-common.yml \
+    -f installation/docker-compose-erpnext.yml \
+    -f installation/docker-compose-networks.yml \
+    --project-directory installation up -d
+```
