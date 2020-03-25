@@ -5,4 +5,4 @@ go to site_config.json add
 
 for SSL must
 
-$ sudo apt install libssl1.0-dev
+`sudo apt install libssl1.0-dev`
