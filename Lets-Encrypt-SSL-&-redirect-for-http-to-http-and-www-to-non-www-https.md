@@ -72,8 +72,8 @@ server  {
 
 	listen 443;
 
-	server_name www.domain.com;
+         server_name www.domain.com;
 
-	return 301 https://domain.com;
+         return 301 https://domain.com$request_uri;
 
 }
