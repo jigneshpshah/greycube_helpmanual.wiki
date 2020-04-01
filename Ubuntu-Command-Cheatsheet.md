@@ -15,3 +15,8 @@ To know folder size
 
 `Output`
 `15G     total`
+
+
+file size on disk
+
+`df -h`
