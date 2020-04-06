@@ -11,6 +11,8 @@ Steps to add www to existing setup
 `frappe@server:/opt$ sudo service nginx stop`
 
 `frappe@server:/opt$ sudo ./certbot-auto certonly --standalone -d domain.com -d www.domain.com  --expand`
+
+
 Output:
 <pre><code>
 IMPORTANT NOTES:
