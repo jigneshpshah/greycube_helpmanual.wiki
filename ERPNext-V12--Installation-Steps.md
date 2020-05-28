@@ -1,4 +1,4 @@
-option 1 : 
+# option 1 : 
 
 
 `apt-get install python3-minimal build-essential python3-setuptools`
@@ -23,7 +23,7 @@ option 1 :
 
 `bench restart`
 
-option 2
+# option 2
 
 _**usr: root**_
 
