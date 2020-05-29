@@ -22,6 +22,15 @@ To extract public / private files
 
 `tar xvf publicfiles.tar -C sites/`
 
+move the files if the sitenames are different
+
+public files
+
+`mv -v /home/frappe/frappe-bench/sites/{source_sitename}/public/files/* /home/frappe/frappe-bench/sites/{target_site_name e.g.site1.local}/public/files/`
+
+private files
+
+`mv -v /home/frappe/frappe-bench/sites/{source_sitename}/private/files/* /home/frappe/frappe-bench/sites/{target_site_name e.g.site1.local}/private/files/`
 
 6. bench --site [sitename] migrate
 
