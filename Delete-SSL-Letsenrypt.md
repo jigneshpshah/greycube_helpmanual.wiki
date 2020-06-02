@@ -1,5 +1,7 @@
 
-#### Go to cd /opt
+####  Delete SSL
+
+######Step 0 : Go to cd /opt
 
 1. Take Backup
 
