@@ -16,3 +16,21 @@ to reset to a specific branch
 
 e.g. `git reset --hard origin/version-12`
 
+
+rename remote from origin to upstream
+
+`git remote rename origin upstream`
+
+
+git clone branch
+
+`git clone -b version-12 https://github.com/frappe/frappe.git`
+
+to know remote 
+
+`git remote -v`
+
+to know branch
+
+`git branch `
+
