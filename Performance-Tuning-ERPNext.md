@@ -53,5 +53,48 @@ Check for mysql settings at etc/mysql/my.cnf
 
 Change the value of the **innodb_buffer_pool_size**
 
+To check the minimum required innodb_buffer_pool_size
 
+<pre>
+<code>
+SELECT CONCAT(CEILING(RIBPS/POWER(1024,pw)),SUBSTR(' KMGT',pw+1,1))
+Recommended_InnoDB_Buffer_Pool_Size FROM
+(
+    SELECT RIBPS,FLOOR(LOG(RIBPS)/LOG(1024)) pw
+    FROM
+    (
+        SELECT SUM(data_length+index_length)*1.1*growth RIBPS
+        FROM information_schema.tables AAA,
+        (SELECT 1.25 growth) BBB
+        WHERE ENGINE='InnoDB'
+    ) AA
+) A;
+</code>
+</pre>
 
+# Useful Links
+
+1. To check the I/O of the server : https://discuss.erpnext.com/t/maintenance-for-erpnext-performance/50412/15
+
+`wget -qO- bench.sh | bash`
+
+2. To know server network/internet connectivity with google
+
+https://stackoverflow.com/questions/18215389/how-do-i-measure-request-and-response-times-at-once-using-curl
+
+a. Create a new file, curl-format.txt, and paste in:
+<pre>
+<code>
+    time_namelookup:  %{time_namelookup}s\n
+       time_connect:  %{time_connect}s\n
+    time_appconnect:  %{time_appconnect}s\n
+   time_pretransfer:  %{time_pretransfer}s\n
+      time_redirect:  %{time_redirect}s\n
+ time_starttransfer:  %{time_starttransfer}s\n
+                    ----------\n
+         time_total:  %{time_total}s\n
+
+</code>
+</pre>
+
+b. `curl -w “@curl-format.txt” -o /dev/null -s “http://google.com/ `
