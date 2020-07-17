@@ -10,4 +10,4 @@ Any Stock Transaction  done for a particular _Item- A _on say **13-July-2020 12:
 * Delivery Note
 * Sales Invoice ( Stock Update)
 
-[greycube.in](https://greycube.in)
+[greycube.in - ERPNext Partner & Service Provider](https://greycube.in)
