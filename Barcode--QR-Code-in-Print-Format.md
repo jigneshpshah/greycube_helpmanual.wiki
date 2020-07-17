@@ -39,3 +39,5 @@ Result
 <img src="http://www.barcodes4.me/barcode/qr/chair.png?value=https://primemedical.erpnext.com/products/chair-cszzc" alt="QR invoice#"></img>
 
 
+
+[greycube.in - ERPNext Partner & Service Provider](https://greycube.in)
