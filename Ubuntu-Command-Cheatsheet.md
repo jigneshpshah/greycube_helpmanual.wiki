@@ -17,6 +17,21 @@ To know folder size
 `15G     total`
 
 
+To know the size of the files/ folder 
+
+`du -h --max-depth=1 /path/to/directory`
+
+
+
 file size on disk
 
 `df -h`
+
+
+
+
+to unmount the disk
+
+sudo umount /dev/sdb
+OR
+sudo umount /path/to/directory
