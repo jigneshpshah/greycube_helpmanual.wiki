@@ -27,7 +27,9 @@ file size on disk
 
 `df -h`
 
+top 10 files by size 
 
+`du -hsx * | sort -rh | head -10`
 
 
 to unmount the disk
