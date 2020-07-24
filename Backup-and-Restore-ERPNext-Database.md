@@ -1,3 +1,7 @@
+#### To get backup from the source
+
+`bench --site <sitename> backup --with-files`
+
 After downloading .sql backup file from the source server
 
 I did the below steps on target server
