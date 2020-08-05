@@ -1,5 +1,7 @@
 # option 1 : 
 
+`apt-get update`
+
 
 `apt-get install python3-minimal build-essential python3-setuptools`
 
