@@ -20,6 +20,9 @@ I did the below steps on target server
 
 `bench --site [sitename] --force restore [path to database backup file] --with-private-files [relative-path-to-private-files-backup-file] --with-public-files [relative-path-to-public-files-backup-file]`
 
+
+### Option 2 - manually
+
 OR 
 
 `mysql -u root -p --database=dbname < sitename_backup.sql`
