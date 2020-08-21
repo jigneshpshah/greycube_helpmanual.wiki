@@ -20,6 +20,8 @@
 `sudo -H python3 install.py --production --user [frappe-user] --mysql-root-password [mypassword] --admin-password [admin-password]`
 
 
+***
+
 `sudo python3 install.py`
 
 `cd frappe-bench/`
