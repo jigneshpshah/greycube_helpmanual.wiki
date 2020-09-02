@@ -98,3 +98,8 @@ a. Create a new file, curl-format.txt, and paste in:
 </pre>
 
 b. `curl -w “@curl-format.txt” -o /dev/null -s “http://google.com/ `
+
+
+# To increase speed put your IP in ignore ip list in fail2ban
+
+https://laymanclass.com/how-to-use-fail2ban-on-ubuntu-18-04/ 
