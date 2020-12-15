@@ -27,3 +27,4 @@ sudo mysql_upgrade -u root -p
 
 
 </pre>
+Ref : https://mariadb.com/kb/en/installing-mariadb-deb-files/#installing-mariadb-packages-with-apt
