@@ -28,3 +28,5 @@ sudo mysql_upgrade -u root -p
 
 </pre>
 Ref : https://mariadb.com/kb/en/installing-mariadb-deb-files/#installing-mariadb-packages-with-apt
+
+https://discuss.erpnext.com/t/important-mariadb-version-10-3-action-required-before-update/37717?u=jignesh_shah
