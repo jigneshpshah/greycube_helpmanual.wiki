@@ -51,3 +51,7 @@ and for Header
     {% endif %}
 {%- endmacro -%}
 {{ add_header(0,1,doc,letter_head, no_letterhead) }}`
+
+
+### Print Settings
+uncheck > Allow Page Break in Table
