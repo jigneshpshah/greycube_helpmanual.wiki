@@ -19,7 +19,7 @@ Options value
 	port> 
         password > {keyinhere}
 	key_use_agent> false
-	use_insecure_cipher> 2
+	use_insecure_cipher> true
 	disable_hashcheck> false
 
 
