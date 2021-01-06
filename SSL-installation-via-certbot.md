@@ -38,3 +38,9 @@ ensure same is in site_config.json
 
 </pre>
 Ref:https://discuss.erpnext.com/t/certbot-auto-replaced-with-certbot/67692
+
+
+to view certificate 
+<pre>
+certbot certificates
+</pre>
