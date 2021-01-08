@@ -47,3 +47,13 @@ certbot certificates
 ref:
 https://certbot.eff.org/docs/using.html#:~:text=You%20can%20use%20certonly%20or,Certbot%20updates%20the%20existing%20certificate.
 </pre>
+
+
+[c] Auto renewal
+
+Login as root or a user with superuser privileges, run crontab -e and enter:
+<pre>
+# renew letsencrypt certificates on 1st Monday of every month and get an email if it gets executed
+MAILTO="admin@gc.in"
+0 0 1-7 * * [ "$(date '+\%a')" = "Mon" ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
+</pre>
