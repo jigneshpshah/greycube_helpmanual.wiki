@@ -57,3 +57,12 @@ Login as root or a user with superuser privileges, run crontab -e and enter:
 MAILTO="admin@gc.in"
 0 0 1-7 * * [ "$(date '+\%a')" = "Mon" ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
 </pre>
+
+
+[D] DELETE CERTIFICATE
+<pre>
+certbot revoke --cert-path /etc/letsencrypt/live/CERTNAME/cert.pem
+
+certbot delete --cert-name example.com
+
+</pre>
