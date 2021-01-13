@@ -29,8 +29,8 @@ it would give output..like below..note the certificate path generated and ensure
 ensure same is in site_config.json
 (2)frappe@vmi494576:~/frappe-bench/sites/abc.xyz.com$ nano site_config.json
 
-"ssl_certificate":/etc/letsencrypt/live/abc.xyz.com/fullchain.pem,
-"ssl_certificate_key":/etc/letsencrypt/live/abc.xyz.com/privkey.pem
+"ssl_certificate":"/etc/letsencrypt/live/abc.xyz.com/fullchain.pem",
+"ssl_certificate_key":"/etc/letsencrypt/live/abc.xyz.com/privkey.pem"
 
 (3)~/frappe-bench$ bench setup nginx
 (4)/frappe-bench$ sudo service nginx restart
