@@ -33,7 +33,7 @@ ensure same is in site_config.json
 "ssl_certificate_key":"/etc/letsencrypt/live/abc.xyz.com/privkey.pem"
 
 (3)~/frappe-bench$ bench setup nginx
-(4)/frappe-bench$ sudo service nginx restart
+(4)/frappe-bench$ sudo service nginx start
 (5)~/frappe-bench$ sudo service nginx reload
 
 </pre>
