@@ -1,3 +1,9 @@
+## To boost Speed
+
+install cloudflare wrap app : https://one.one.one.one/
+OR change your DNS to 8.8.8.8 (from Google)
+
+
 # To increase HTTP timeout , to solve Request Timeout Error
 
 ### Update bench config
