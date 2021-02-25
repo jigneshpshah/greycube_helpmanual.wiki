@@ -1,7 +1,6 @@
 <pre>
 <code>
 
-
 {%- macro add_header(page_num, max_pages, doc, letter_head, no_letterhead) -%}
     {% if letter_head and not no_letterhead %}
     <div class="letter-head">{{ letter_head }}</div>
@@ -85,8 +84,8 @@
         <td style="text-align: center;">{{doc.base_net_total}} </td>
         <td style="text-align: center;">{{ doc.items|sum(attribute='tax_amount') }}</td>
         <td style="text-align: center;">{{ '%0.2f' | format(discounttotoal | sum) }} </td>
-        <td style="text-align: center;">  </td>
         <td style="text-align: center;">{{ '%0.2f' | format(pricelisttotal | sum) }}</td>
+          <td style="text-align: center;">  </td>
         <td style="text-align: center;" colspan="4">Total</td>
         
       </tr>
