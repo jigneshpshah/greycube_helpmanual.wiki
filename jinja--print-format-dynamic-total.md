@@ -86,31 +86,31 @@
         <td style="text-align: center;">{{ '%0.2f' | format(discounttotoal | sum) }} </td>
         <td style="text-align: center;">{{ '%0.2f' | format(pricelisttotal | sum) }}</td>
           <td style="text-align: center;">  </td>
-        <td style="text-align: center;" colspan="4">Total</td>
+        <td style="text-align: center;" colspan="4">{{_("Total")}}</td>
         
       </tr>
        <tr>
-            <td style="text-align: center;">{{ doc.items|sum(attribute='tax_amount') }} </td>
-            <td>VAT</td>
+            <td style="text-align: center;"><b>{{ doc.items|sum(attribute='tax_amount') }} </b> </td>
+            <td><b>{{_("VAT")}}</b></td>
             <td style="text-align: center;" colspan="7"> </td>
         </tr>
       <tr>
         <th style="text-align: center;">{{doc.grand_total}} </th>
-        <td style="text-align: center;" colspan="8"> {{doc.in_words}} : Amount in Words </td>
+        <td style="text-align: center;" colspan="8"> {{doc.in_words}} {{_(": Amount in Words")}} </td>
       </tr>
   </tfoot>
 </table>
 
 {% if doc.accounts_receivable_summary_cf %}
-<div style="clear: both; text-align: right;">
+<div style="clear: both;">
   <table class="table " style="margin:10px 0; padding: 0;  display: inline-block;  ">
     <tbody style="display: inline-block;">
       <tr>
-        <td colspan="3">  </td>
-        <td colspan="3" style="text-align: right;"> Customer Aging </td>
+        
+        <td colspan="9" style="text-align:left;border-top: 0;"> {{_("Customer Aging")}}  </td>
       </tr>
       <tr>
-          <td>{{ doc.accounts_receivable_summary_cf or '' }}</td>
+          <td colspan="9" style="text-align:left;border-top: 0;">{{ doc.accounts_receivable_summary_cf or '' }}</td>
       </tr>
      
       </tbody>
@@ -125,23 +125,23 @@
 <table class="table" style="margin:10px 0; padding: 0; ">
       <tr>
         
-        <td style="text-align: left;"> Customer Stamp </td>
-        <td >  </td>
-        <td style="text-align: left;"> Received By  </td>
-        <td >  </td>
-        <td style="text-align: left;"> Reviewed By  </td>
-        <td >  </td>
-        <td style="text-align: left;"> Prepared By  </td>
+        <td style="text-align: left; border-top: 0;"> Customer Stamp </td>
+        <td style="border-top: 0;">  </td>
+        <td style="text-align: left; border-top: 0;"> Received By  </td>
+        <td style="border-top: 0;">  </td>
+        <td style="text-align: left; border-top: 0;"> Reviewed By  </td>
+        <td style="border-top: 0;">  </td>
+        <td style="text-align: left; border-top: 0;"> Prepared By  </td>
 
       </tr>
       <tr>
-        <td style="text-align: left;"> _____________ </td>
-        <td >  </td>
-        <td style="text-align: left;"> _____________  </td>
-        <td >  </td>
-        <td style="text-align: left;"> _____________  </td>
-        <td >  </td>
-        <td style="text-align: left;"> _____________  </td>
+        <td style="text-align: left; border-top: 0;"> _____________ </td>
+        <td style="border-top: 0;">  </td>
+        <td style="text-align: left; border-top: 0;"> _____________  </td>
+        <td style="border-top: 0;">  </td>
+        <td style="text-align: left; border-top: 0;"> _____________  </td>
+        <td style="border-top: 0;">  </td>
+        <td style="text-align: left; border-top: 0;"> _____________  </td>
       </tr>
       
   </table>
