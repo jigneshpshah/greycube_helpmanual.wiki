@@ -1,6 +1,7 @@
 <pre>
 <code>
 
+
 {%- macro add_header(page_num, max_pages, doc, letter_head, no_letterhead) -%}
     {% if letter_head and not no_letterhead %}
     <div class="letter-head">{{ letter_head }}</div>
@@ -19,27 +20,27 @@
 
 	<tr>
     <td style="text-align: right; border: 0;">{{doc.name}}</td>
-    <td style="text-align: left; border: 0;"><b>Invoice Number:</b></td>
+    <td style="text-align: left; border: 0;"><b> {{_("Invoice Number:")}} </b></td>
     <td style="text-align: right; border: 0;">{{doc.posting_date}}</td>
-		<td style="text-align: left; border: 0;"><b>Invoice Date:</b></td>
+		<td style="text-align: left; border: 0;"><b> {{_("Invoice Date:")}} </b></td>
 	</tr>
 	<tr>
     <td style="text-align: right; border: 0;" >{{doc.customer_name}}</td>
-		<td style="text-align: left; border: 0;"><b>Customer Name:</b></td>
+		<td style="text-align: left; border: 0;"><b> {{_("Customer Name:")}} </b></td>
 		<td style="text-align: right; border: 0;">{{doc.sales_partner}}</td>
-    <td style="text-align: left; border: 0;"><b>Sales Partner:</b></td>
+    <td style="text-align: left; border: 0;"><b> {{_(" Sales Partner:")}} </b></td>
 	</tr>
 	<tr>
 		<td style="text-align: right; border: 0;">{{doc.customer_code_cf}}</td>
-    <td style="text-align: left; border: 0;"><b>Customer No:</b></td>
+    <td style="text-align: left; border: 0;"><b> {{_("Customer No:")}} </b></td>
     <td style="text-align: right; border: 0;">{{doc.sales_partner_no_cf or ''}}</td>
-    <td style="text-align: left; border: 0;"><b>Sales Partner No:</b></td>
+    <td style="text-align: left; border: 0;"><b> {{_("Sales Partner No:")}} </b></td>
 	</tr>
 	<tr>
     <td style="text-align: right; border: 0;">{{doc.tax_id or ''}}</td>
-    <td style="text-align: left; border: 0;"><b>Tax No:</b></td>
+    <td style="text-align: left; border: 0;"><b>  {{_("Tax No:")}} </b></td>
     <td style="text-align: right; border: 0;">{{doc.invoice_type_cf}}</td>
-    <td style="text-align: left; border: 0;"><b>Invoice Type:</b></td>
+    <td style="text-align: left; border: 0;"><b> {{_(" Invoice Type:")}}  </b></td>
   </tr>
 	
 </table>
@@ -51,7 +52,7 @@
 	   <th style="text-align: center;">  {{_("Tax Amount")}}</th>
 	  <th style="text-align: center;">  {{_("Discount Amount")}}</th>
 	 
-	  <th style="text-align: center;">   {{_("Price")}}</th>
+	  <th style="text-align: center;">   {{_("Rate")}}</th>
       <th style="text-align: center;">  {{_("QTY")}}</th>
       <th style="text-align: center;">  {{_("Description")}}</th>
       <th style="text-align: center;"> {{_("Item Code")}} </th>
@@ -103,18 +104,12 @@
 
 {% if doc.accounts_receivable_summary_cf %}
 <div style="clear: both;">
-  <table class="table " style="margin:10px 0; padding: 0;  display: inline-block;  ">
-    <tbody style="display: inline-block;">
-      <tr>
+ 
         
-        <td colspan="9" style="text-align:left;border-top: 0;"> {{_("Customer Aging")}}  </td>
-      </tr>
-      <tr>
-          <td colspan="9" style="text-align:left;border-top: 0;">{{ doc.accounts_receivable_summary_cf or '' }}</td>
-      </tr>
+      <span>{{_("Customer Aging")}}  </span>
      
-      </tbody>
-  </table>  
+          {{ doc.accounts_receivable_summary_cf or '' }}
+     
 </div>
 {% endif %}
 <br>
