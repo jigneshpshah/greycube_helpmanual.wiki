@@ -80,3 +80,14 @@ target server should be ahead of source server.
 Refer Link : https://discuss.erpnext.com/t/restore-from-backup-skip-setup-wizard-keep-customization-verify-db-records/43588/3?u=jignesh_shah
 
 https://discuss.erpnext.com/t/how-to-restore-a-database-from-a-backup-bench-backup-bench-restore/41783/2
+
+
+### To Remove installed-apps
+
+<pre>
+<code>
+select name, defvalue from tabDefaultValue where defkey = 'installed_apps'
+
+update tabDefaultValue set defvalue = "[""frappe"", ""erpnext""]" where name="42b752cf94" and  defkey = 'installed_apps';
+</code>
+</pre>
