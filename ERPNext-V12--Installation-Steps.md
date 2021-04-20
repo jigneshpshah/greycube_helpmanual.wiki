@@ -1,6 +1,15 @@
 # option 1 : 
 
+
+Login with root
+
+$ enable_ipv6
+
+$ shutdown -r now
+
 `apt-get update`
+
+
 
 
 `apt-get install python3-minimal build-essential python3-setuptools`
