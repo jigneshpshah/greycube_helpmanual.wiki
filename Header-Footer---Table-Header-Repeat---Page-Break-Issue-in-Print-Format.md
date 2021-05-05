@@ -55,3 +55,12 @@ and for Header
 
 ### Print Settings
 uncheck > Allow Page Break in Table
+
+### Page Break after specific
+
+Step 1: add below code in Custom HTML tag / custom print format 
+
+<pre><code> <div class="page-break"></div> </code></pre>
+
+Step 2: Click on PDF 
+
