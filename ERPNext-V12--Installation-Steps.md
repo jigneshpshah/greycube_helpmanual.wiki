@@ -20,14 +20,16 @@ $ shutdown -r now
 
 `su - frappe`
 
-`wget https://raw.githubusercontent.com/frappe/bench/master/playbooks/install.py`
+`wget https://raw.githubusercontent.com/frappe/bench/develop/install.py`
 
 `export LC_ALL=C.UTF-8`
 
 `export LANG=C.UTF-8`
 
-`sudo -H python3 install.py --production --user [frappe-user] --mysql-root-password [mypassword] --admin-password [admin-password]`
+`sudo -H python3 install.py --production --user [frappe-user] --mysql-root-password [mypassword] --admin-password [admin-password] --bench-branch master --verbose --container `
 
+after that for site creation
+`bench new-site [XX.YY.com] --db-name [XX] --install-app erpnext --admin-password [admin-password]`
 
 ***
 
