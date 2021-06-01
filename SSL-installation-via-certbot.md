@@ -15,6 +15,7 @@ Ref:https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx
 
 B] Get certificate
 <pre>
+$ bench config dns_multitenant on
 $ sudo service nginx stop
 
 (1)$ sudo certbot certonly --standalone
