@@ -1,0 +1,1 @@
+ {{ frappe.utils.get_url_to_form(doc.doctype,doc.name) }}
