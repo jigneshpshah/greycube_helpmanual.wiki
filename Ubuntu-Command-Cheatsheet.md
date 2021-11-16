@@ -37,3 +37,12 @@ to unmount the disk
 sudo umount /dev/sdb
 OR
 sudo umount /path/to/directory
+
+
+find file
+
+<pre>
+<code>
+find . -name "*filenamekeyword*"
+</code>
+</pre>
