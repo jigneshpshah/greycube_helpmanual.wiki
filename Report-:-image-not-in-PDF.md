@@ -17,3 +17,7 @@ last post of https://github.com/wkhtmltopdf/wkhtmltopdf/issues/3001
 * $ sudo dpkg -i wkhtmltox_0.12.5-1.bionic_amd64.deb
 * $ sudo apt -f install
 
+Getlibssl1.1 
+* $ wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1-1ubuntu2.1~18.04.13_amd64.deb
+* $ sudo dpkg -i libssl1.1_1.1.1-1ubuntu2.1~18.04.13_amd64.deb
+
