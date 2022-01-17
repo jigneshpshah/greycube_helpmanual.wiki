@@ -1,6 +1,7 @@
 For Ubuntu 18.04.2 LTS and ERPNext v12
 
 * $ wkhtmltopdf --version
+
 It should be wkhtmltopdf 0.12.5 (with patched qt)
 
 Also, 
