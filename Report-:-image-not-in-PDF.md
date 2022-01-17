@@ -6,7 +6,7 @@ It should be wkhtmltopdf 0.12.5 (with patched qt)
 
 Also, 
 test it
-https://discuss.erpnext.com/t/pdf-problem-after-using-lets-encrypt-to-setup-https/41553/7
+* $ wkhtmltopdf 'https://www.google.com' google.pdf
 
 
 If it is wkhtmltopdf 0.12.3 (with patched qt)
