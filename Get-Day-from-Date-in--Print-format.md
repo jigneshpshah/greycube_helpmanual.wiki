@@ -1,0 +1,1 @@
+{{ frappe.utils.format_date(doc.transaction_date, 'EEE') }}
