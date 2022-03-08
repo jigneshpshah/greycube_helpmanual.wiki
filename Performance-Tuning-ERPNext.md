@@ -114,6 +114,7 @@ b. `curl -w “@curl-format.txt” -o /dev/null -s “http://google.com/ `
 path 
 
 `/etc/fail2ban/jail.conf`
-
+`ex ignoreip = 127.0.0.1/8 ::1 46.152.155.81`
+`systemctl restart fail2ban.service`
 
 https://laymanclass.com/how-to-use-fail2ban-on-ubuntu-18-04/ 
