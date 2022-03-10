@@ -67,4 +67,6 @@ certbot revoke --cert-path /etc/letsencrypt/live/CERTNAME/cert.pem
 
 certbot delete --cert-name example.com
 
+OR
+`sudo certbot delete --cert-name example.com`
 </pre>
