@@ -113,7 +113,7 @@ b. `curl -w “@curl-format.txt” -o /dev/null -s “http://google.com/ `
 
 path 
 
-`/etc/fail2ban/jail.conf`
+`sudo nano /etc/fail2ban/jail.conf`
 
 `ex ignoreip = 127.0.0.1/8  46.152.155.81`
 
