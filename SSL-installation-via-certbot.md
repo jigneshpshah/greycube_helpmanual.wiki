@@ -55,9 +55,12 @@ https://certbot.eff.org/docs/using.html#:~:text=You%20can%20use%20certonly%20or,
 
 Login as root or a user with superuser privileges, run crontab -e and enter:
 <pre>
+
+MAILTO="admin@greycube.in"
+# run every first friday of month at 12:30 midnight
+30 0 1-7 * 5 && sudo service nginx stop && sudo certbot renew --quiet && sudo service nginx start
 # renew letsencrypt certificates on 1st Monday of every month and get an email if it gets executed
-MAILTO="admin@gc.in"
-0 0 1-7 * * [ "$(date '+\%a')" = "Mon" ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
+# 0 0 1-7 * * [ "$(date '+\%a')" = "Mon" ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
 </pre>
 
 
