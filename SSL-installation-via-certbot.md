@@ -61,6 +61,8 @@ MAILTO="admin@greycube.in"
 30 0 1-7 * 5 && sudo service nginx stop && sudo certbot renew --quiet && sudo service nginx start
 # renew letsencrypt certificates on 1st Monday of every month and get an email if it gets executed
 # 0 0 1-7 * * [ "$(date '+\%a')" = "Mon" ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
+# renew letsencrypt certificates on 1st Sunday of every month and get an email if it gets executed
+30 0 1-7 * 7 && sudo service nginx stop && sudo certbot renew --quiet && sudo service nginx start
 </pre>
 
 
