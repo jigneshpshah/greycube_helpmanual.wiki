@@ -64,6 +64,9 @@ MAILTO="admin@greycube.in"
 # renew letsencrypt certificates on 1st Sunday of every month and get an email if it gets executed
 MAILTO="admin@greycube.in"
 30 1 1-7 * 7 sudo service nginx stop && sudo certbot renew && sudo service nginx start
+
+# renew letsencrypt certificates on 1st Friday of every month and get an email if it gets executed
+30 1 1-7 * 5 sudo service nginx stop && sudo certbot renew && sudo service nginx start
 </pre>
 
 
