@@ -106,3 +106,51 @@ echo "Backup Ends- "$local_site_name
 	0 22 * * * /bin/sh /home/frappe/frappe-bench/backup_script.sh >> /home/frappe/frappe-bench/logs/autobackup_log.log 2>&1
     ```
     * sudo cron service restart
+
+
+***
+
+# Setup rclone for s3 Object on client server
+
+[RClone for Contabo S3 Object setup](https://satcit.me/index.php/2022/03/15/contabo-object-storage-rclone)
+
+***
+```sh
+#!/bin/bash 
+# https://satcit.me/index.php/2022/03/15/contabo-object-storage-rclone
+#server - bench level variables
+rclone_remote_name="greycube_backup_server_contabo2_s3"
+
+frappe_bench_path="/home/frappe/frappe-bench"
+frappe_sites_path="/home/frappe/frappe-bench/sites"
+app_version_file='/app_version.json'
+
+ip4=$(/sbin/ip -o -4 addr list eth0 | awk '{print $4}' | cut -d/ -f1)
+
+#for each site 
+cd $frappe_sites_path
+for f in */ ;
+do
+    if [ -d "$f" ]; then
+        local_site_name=${f%/}
+        if [ "${local_site_name}" != "assets" ]; then
+		echo "$local_site_name"
+			cd $frappe_bench_path
+			local_site_backup_path="/home/frappe/frappe-bench/sites/${local_site_name}/private/backups"
+			remote_backup_path="${ip4}-${local_site_name}"
+
+			echo "Backup Starts - "$local_site_name
+			/usr/local/bin/bench --site $local_site_name execute frappe.utils.change_log.get_versions > $local_site_backup_path$app_version_file
+			/usr/local/bin/bench --site $local_site_name backup --with-files
+			# delete all but 13 newest files [1 backup has 4 files i.e. private/public/site_config/DB and app_version]
+			cd $local_site_backup_path
+			ls -1tr | head -n -13 | xargs -d '\n' rm -f --
+			cd $frappe_bench_path
+			# create bucket
+			rclone mkdir $rclone_remote_name:$remote_backup_path
+			rclone sync $local_site_backup_path $rclone_remote_name:$remote_backup_path
+			echo "Backup Ends- "$local_site_name		
+	fi
+    fi	
+done
+```
