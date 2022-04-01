@@ -79,3 +79,6 @@ certbot delete --cert-name example.com
 OR
 `sudo certbot delete --cert-name example.com`
 </pre>
+
+[E]Renew single CERTIFICATE
+`sudo certbot renew --cert-name domain1.com
