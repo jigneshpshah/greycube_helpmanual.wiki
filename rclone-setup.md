@@ -131,7 +131,6 @@ ip4=$(/sbin/ip -o -4 addr list eth0 | awk '{print $4}' | cut -d/ -f1)
 cd $frappe_sites_path
 for f in */ ;
 do
-    if [ -d "$f" ]; then
         local_site_name=${f%/}
         if [ "${local_site_name}" != "assets" ]; then
 		echo "$local_site_name"
@@ -142,15 +141,14 @@ do
 			echo "Backup Starts - "$local_site_name
 			/usr/local/bin/bench --site $local_site_name execute frappe.utils.change_log.get_versions > $local_site_backup_path$app_version_file
 			/usr/local/bin/bench --site $local_site_name backup --with-files
-			# delete all but 13 newest files [1 backup has 4 files i.e. private/public/site_config/DB and app_version]
+			# delete all but 7 newest files [1 backup has 4 files i.e. private/public/site_config/DB and app_version]
 			cd $local_site_backup_path
-			ls -1tr | head -n -13 | xargs -d '\n' rm -f --
+			ls -1tr | head -n -7 | xargs -d '\n' rm -f --
 			cd $frappe_bench_path
 			# create bucket
 			rclone mkdir $rclone_remote_name:$remote_backup_path
 			rclone sync $local_site_backup_path $rclone_remote_name:$remote_backup_path
 			echo "Backup Ends- "$local_site_name		
 	fi
-    fi	
 done
 ```
