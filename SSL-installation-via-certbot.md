@@ -2,15 +2,6 @@
 
 [A] Remove certbot-auto and install certbot
 #### One time setup
-<pre>
-$ sudo apt update
-$ sudo apt install snapd
-$ sudo snap install core; sudo snap refresh core
-$ sudo apt-get remove certbot
-$ sudo snap install --classic certbot
-$ sudo ln -s /snap/bin/certbot /usr/bin/certbot
-$ bench config dns_multitenant on
-</pre>
 
 ```sh
 sudo apt update
