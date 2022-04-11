@@ -12,6 +12,16 @@ $ sudo ln -s /snap/bin/certbot /usr/bin/certbot
 $ bench config dns_multitenant on
 </pre>
 
+```sh
+sudo apt update
+sudo apt install snapd
+sudo snap install core; sudo snap refresh core
+sudo apt-get remove certbot
+sudo snap install --classic certbot
+sudo ln -s /snap/bin/certbot /usr/bin/certbot
+bench config dns_multitenant on
+
+```
 Ref:https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx
 
 B] Get certificate
