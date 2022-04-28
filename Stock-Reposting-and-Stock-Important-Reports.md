@@ -16,6 +16,14 @@ presentation for explanation: https://www.youtube.com/watch?v=mw3WAnekGIM
 Whenever backdated transaction is detected, instead of
 fully processing it while submitting, the processing is queued using "Repost
 Item Valuation" doctype. Every hour a scheduled job runs and processes this
+
+
+## Code for Repost
+
+https://github.com/frappe/erpnext/blob/b77b3780d637c65ccd20dfd7e2b2ac28b727ca6d/erpnext/stock/stock_balance.py#L12
+
+
+
 queue (for up to maximum of 25 minutes)
 
 
