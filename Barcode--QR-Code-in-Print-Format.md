@@ -38,6 +38,22 @@ Result
 
 <img src="http://www.barcodes4.me/barcode/qr/chair.png?value=https://primemedical.erpnext.com/products/chair-cszzc" alt="QR invoice#"></img>
 
+## jinja macro for barcode from item_code
+
+```
+{% macro render_barcode(item_code) %}
+    
+    {% set bc = frappe.db.get_value("Item Barcode", {"parent" : item_code }, ['barcode'], as_dict = 1) %}
+    
+    {% if bc and bc.barcode %}
+        <img alt="{{bc.barcode}}"  height="30px" width="80px"
+            src="http://bwipjs-api.metafloor.com/?bcid=code128&text={{bc.barcode}}&includetext">
+    {% endif %}
+
+{% endmacro %}
+
+``` 
+
 
 
 [greycube.in - ERPNext Partner & Service Provider](https://greycube.in)
