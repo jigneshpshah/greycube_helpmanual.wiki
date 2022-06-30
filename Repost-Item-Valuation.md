@@ -1,3 +1,27 @@
+### Repost Types
+
+break the _transaction wise_ reposts into _Item-Warehouse wise _reposts. 
+
+That will be a bit faster since many transactions may share the same item-warehouse. This will add more no. of repost entries to the queue (since a transaction is broken down into item-warehouses) but will ingest faster and skip duplicate item-warehouse entries.
+But for new repost entries being created everyday, they will be ingested the usual way
+If an extremely large no. of new repost entries (a lot of backdated entries) gets queued, it will require waiting again
+
+
+ to split Transaction-wise reposts to item-warehouse rows in transactions change Stock Reposting Settings to 
+
+Use Item based reposting
+
+
+
+
+
+
+
+### The Origin of Repost
+
+***
+
+
 https://github.com/frappe/erpnext/pull/24031
 
 The Problem:
