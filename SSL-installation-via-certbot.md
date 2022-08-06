@@ -85,6 +85,8 @@ certbot delete --cert-name example.com
 
 OR
 `sudo certbot delete --cert-name example.com`
+
+once deleted need to run bench setup nginx
 </pre>
 
 [E] Renew single CERTIFICATE
