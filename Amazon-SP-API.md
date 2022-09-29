@@ -1,0 +1,15 @@
+### Developer registration
+[https://www.youtube.com/watch?v=MxmmoSfxSRU](https://www.youtube.com/watch?v=MxmmoSfxSRU)
+
+
+
+### py library
+[https://github.com/saleweaver/python-amazon-sp-api](https://github.com/saleweaver/python-amazon-sp-api)
+
+Docs: [https://sp-api-docs.saleweaver.com/endpoints/sales/](https://sp-api-docs.saleweaver.com/endpoints/sales/)
+
+### SP-API Playground
+[https://sp-api-playground.saleweaver.com/api/orders-api-model/ordersV0.json](https://sp-api-playground.saleweaver.com/api/orders-api-model/ordersV0.json)
+
+### Amazon Orders with SP-API
+[https://www.youtube.com/watch?v=bHBFElmWRNg](https://www.youtube.com/watch?v=bHBFElmWRNg)
