@@ -1,3 +1,14 @@
+#### Create a Seller Central Account and Developer account
+https://jesseevers.com/selling-partner-api-access/
+https://quantifyninja.com/a/blog/how-to-register-and-use-amazon-sp-api
+
+
+
+
+### Endpoint
+https://sellingpartnerapi-eu.amazon.com/
+
+
 ### Developer registration
 [https://www.youtube.com/watch?v=MxmmoSfxSRU](https://www.youtube.com/watch?v=MxmmoSfxSRU)
 
