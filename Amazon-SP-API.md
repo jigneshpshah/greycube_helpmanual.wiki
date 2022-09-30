@@ -11,6 +11,7 @@ https://quantifyninja.com/a/blog/how-to-register-and-use-amazon-sp-api
 https://sellingpartnerapi-eu.amazon.com/
 
 
+
 ### Developer registration
 [https://www.youtube.com/watch?v=MxmmoSfxSRU](https://www.youtube.com/watch?v=MxmmoSfxSRU)
 
@@ -25,6 +26,11 @@ Docs: [https://sp-api-docs.saleweaver.com/endpoints/sales/](https://sp-api-docs.
 
 ### SP-API Playground
 [https://sp-api-playground.saleweaver.com/api/orders-api-model/ordersV0.json](https://sp-api-playground.saleweaver.com/api/orders-api-model/ordersV0.json)
+
+
+### Postman
+[https://www.postman.com/restless-capsule-266764/workspace/amazon-spapi/request/14782630-2ee08c40-3fda-4ade-8d0d-a08585ccd81d](https://www.postman.com/restless-capsule-266764/workspace/amazon-spapi/request/14782630-2ee08c40-3fda-4ade-8d0d-a08585ccd81d)
+
 
 ### Amazon Orders with SP-API
 [https://www.youtube.com/watch?v=bHBFElmWRNg](https://www.youtube.com/watch?v=bHBFElmWRNg)
