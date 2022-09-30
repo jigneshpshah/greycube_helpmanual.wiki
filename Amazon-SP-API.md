@@ -14,6 +14,8 @@ https://sellingpartnerapi-eu.amazon.com/
 ### Developer registration
 [https://www.youtube.com/watch?v=MxmmoSfxSRU](https://www.youtube.com/watch?v=MxmmoSfxSRU)
 
+### Setup OAUTH
+[https://jesseevers.com/spapi-oauth/](https://jesseevers.com/spapi-oauth/)
 
 
 ### py library
