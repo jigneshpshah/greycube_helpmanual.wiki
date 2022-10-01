@@ -2,6 +2,9 @@
 - https://jesseevers.com/selling-partner-api-access/
 - https://quantifyninja.com/a/blog/how-to-register-and-use-amazon-sp-api
 
+https://developer-docs.amazon.com/sp-api/docs/inventory-and-order-tracking-role
+
+
 [https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer](https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer)
 
 [https://awstip.com/amazon-selling-partner-api-sp-api-manually-integrates-step-by-step-part-1-14ced5dd66fa](https://awstip.com/amazon-selling-partner-api-sp-api-manually-integrates-step-by-step-part-1-14ced5dd66fa)
