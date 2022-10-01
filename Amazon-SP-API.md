@@ -39,7 +39,7 @@ Docs: [https://sp-api-docs.saleweaver.com/endpoints/sales/](https://sp-api-docs.
 [https://www.youtube.com/watch?v=bHBFElmWRNg](https://www.youtube.com/watch?v=bHBFElmWRNg)
 
 
-
+### IAM Process
 ```
 1. Create a new Policy name 'SellingPartnerAPI_Policy'
 {
