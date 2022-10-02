@@ -75,3 +75,7 @@ https://developer-docs.amazon.com/amazon-shipping/docs/off-amazon-guide
 ### node library
 https://github.com/amz-tools/amazon-sp-api
 
+### Order model
+https://github.com/amzn/selling-partner-api-models/blob/main/models/orders-api-model/ordersV0.json
+
+
