@@ -30,6 +30,7 @@ Docs: [https://sp-api-docs.saleweaver.com/endpoints/sales/](https://sp-api-docs.
 ### SP-API Playground
 [https://sp-api-playground.saleweaver.com/api/orders-api-model/ordersV0.json](https://sp-api-playground.saleweaver.com/api/orders-api-model/ordersV0.json)
 
+https://developer-docs.amazon.com/amazon-shipping/docs/off-amazon-guide
 
 ### Postman
 [https://www.postman.com/restless-capsule-266764/workspace/amazon-spapi/request/14782630-2ee08c40-3fda-4ade-8d0d-a08585ccd81d](https://www.postman.com/restless-capsule-266764/workspace/amazon-spapi/request/14782630-2ee08c40-3fda-4ade-8d0d-a08585ccd81d)
