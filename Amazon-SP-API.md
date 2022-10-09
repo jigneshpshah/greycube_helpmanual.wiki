@@ -13,7 +13,8 @@ https://developer-docs.amazon.com/sp-api/docs/inventory-and-order-tracking-role
 ### Endpoint
 https://sellingpartnerapi-eu.amazon.com/
 
-
+### Reports
+https://developer-docs.amazon.com/sp-api/docs/report-type-values
 
 ### Developer registration
 [https://www.youtube.com/watch?v=MxmmoSfxSRU](https://www.youtube.com/watch?v=MxmmoSfxSRU)
