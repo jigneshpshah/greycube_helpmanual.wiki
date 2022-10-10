@@ -15,6 +15,8 @@ https://sellingpartnerapi-eu.amazon.com/
 
 ### Reports
 https://developer-docs.amazon.com/sp-api/docs/report-type-values
+https://developer-docs.amazon.com/sp-api/docs/report-type-values#fulfillment-by-amazon-fba-reports
+
 
 ### Developer registration
 [https://www.youtube.com/watch?v=MxmmoSfxSRU](https://www.youtube.com/watch?v=MxmmoSfxSRU)
