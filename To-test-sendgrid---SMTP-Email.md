@@ -5,3 +5,5 @@ curl --request POST \
   --header 'Content-Type: application/json' \
   --data '{"personalizations": [{"to": [{"email": "recipient@example.com"}]}],"from": {"email": "sendeexampexample@example.com"},"subject": "Hello, World!","content": [{"type": "text/plain", "value": "Heya!"}]}'
 </pre>
+
+Replace YOUR_API_KEY
