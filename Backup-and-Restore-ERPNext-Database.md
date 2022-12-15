@@ -91,3 +91,6 @@ select name, defvalue from tabDefaultValue where defkey = 'installed_apps'
 update tabDefaultValue set defvalue = "[""frappe"", ""erpnext""]" where name="42b752cf94" and  defkey = 'installed_apps';
 </code>
 </pre>
+
+### to directly extract files with different site name
+`tar -xvf 20221213_192207-site1_local-private-files.tar ./site1.local/private/files -C /home/frappe/frappe-bench/sites/erpnext.o2h.com/private/files`
