@@ -1,4 +1,4 @@
-https://bmt.flexsofts.com/desk#Form/Print%20Format/SI%20BMT
+
 
 Sol: add two row with blank content
 
