@@ -15,7 +15,7 @@ bench config dns_multitenant on
 ```
 Ref:https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx
 
-B] Get certificate
+#### B] Get certificate
 <pre>
 
 $ sudo service nginx stop
