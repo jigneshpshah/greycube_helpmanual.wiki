@@ -11,3 +11,8 @@ To unban an IP
 ```
 sudo fail2ban-client set (jailname) unbanip 192.168.0.1
 ```
+
+To check nginx access log 
+```
+sudo tail -100 /var/log/nginx/access.log
+```
