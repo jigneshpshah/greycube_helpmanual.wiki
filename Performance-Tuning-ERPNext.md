@@ -120,3 +120,5 @@ path
 `sudo systemctl restart fail2ban.service`
 
 https://laymanclass.com/how-to-use-fail2ban-on-ubuntu-18-04/ 
+
+`sudo /etc/init.d/fail2ban stop`
