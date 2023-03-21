@@ -7,7 +7,7 @@ reindex all tables
 
 
 ```
-sudo mysqlcheck -a dbname
+sudo mysqlcheck -a dbname -p
 ```
 
 #### from dbeaver for a specific table
