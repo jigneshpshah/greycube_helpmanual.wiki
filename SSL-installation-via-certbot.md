@@ -1,7 +1,7 @@
 
 
 [A] Remove certbot-auto and install certbot
-#### One time setup
+#### One time setup : root user
 
 ```sh
 sudo apt update
@@ -15,7 +15,7 @@ bench config dns_multitenant on
 ```
 Ref:https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx
 
-#### B] Get certificate
+#### B] Get certificate : frappe user
 <pre>
 
 $ sudo service nginx stop
