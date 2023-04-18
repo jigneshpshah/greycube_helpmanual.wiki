@@ -56,6 +56,7 @@ https://certbot.eff.org/docs/using.html#:~:text=You%20can%20use%20certonly%20or,
 
 Login as root or a user with superuser privileges and run: date (you will get client's time zone like:CEST etc.)
 ,then run crontab -e and enter:
+Set time zone from: [Set time zone](https://www.worldtimebuddy.com/)
 <pre>
 
 MAILTO="admin@greycube.in"
