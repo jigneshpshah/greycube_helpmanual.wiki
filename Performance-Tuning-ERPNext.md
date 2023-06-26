@@ -122,3 +122,6 @@ path
 https://laymanclass.com/how-to-use-fail2ban-on-ubuntu-18-04/ 
 
 `sudo /etc/init.d/fail2ban stop`
+
+`systemctl stop fail2ban`
+`sudo systemctl status -l fail2ban`
