@@ -96,3 +96,6 @@ once deleted need to run bench setup nginx
 `sudo certbot renew --cert-name domain1.com
 
 https://eff-certbot.readthedocs.io/en/stable/using.html#certbot-command-line-options
+
+[F] some errors
+`https://codewithkarani.com/2022/08/03/unknown-log-format-main-nginx/`
