@@ -112,6 +112,7 @@ https://eff-certbot.readthedocs.io/en/stable/using.html#certbot-command-line-opt
 * cd sites
 * mv old.greycube.in new.greycube.in
 * cd ..
+* sudo certbot delete --cert-name old.greycube.in
 * sudo service nginx stop
 * bench setup nginx
 * sudo service nginx start
