@@ -99,3 +99,19 @@ https://eff-certbot.readthedocs.io/en/stable/using.html#certbot-command-line-opt
 
 [F] some errors
 `https://codewithkarani.com/2022/08/03/unknown-log-format-main-nginx/`
+
+# Rename site
+* create A record pointing to new.greycube.in
+* create SSL for new.greycube.in
+* update site_config.json with
+```
+"ssl_certificate":"/etc/letsencrypt/live/new.greycube.in/fullchain.pem",
+"ssl_certificate_key":"/etc/letsencrypt/live/new.greycube.in/privkey.pem",
+"host_name": "new.greycube.in"
+```
+* cd sites
+* mv old.greycube.in new.greycube.in
+* cd ..
+* sudo service nginx stop
+* bench setup nginx
+* sudo service nginx start
