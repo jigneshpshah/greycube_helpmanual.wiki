@@ -75,8 +75,8 @@ MAILTO="admin@greycube.in"
 
 MAILTO="quality@flexsofts.com,admin@greycube.in"
 # run at 2:30 early morning saudi arabia time(CEST) on 1st and 3rd friday of every month
-30 2 1-7 * * [ $(date +\%u) = 5 ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
-30 2 15-21 * * [ $(date +\%u) = 5 ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
+30 1 1-7 * * [ $(date +\%u) = 5 ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
+30 1 15-21 * * [ $(date +\%u) = 5 ] && sudo service nginx stop && sudo certbot renew && sudo service nginx start
 
 </pre>
 
