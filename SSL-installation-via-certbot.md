@@ -118,3 +118,12 @@ https://eff-certbot.readthedocs.io/en/stable/using.html#certbot-command-line-opt
 * sudo service nginx stop
 * bench setup nginx
 * sudo service nginx start
+
+[G] from IP to URL
+```
+It is IP based access
+rename site to url 
+backup conf folder nginx and superviosr
+B] Get certificate : frappe user
+[c] Auto renewal
+```
