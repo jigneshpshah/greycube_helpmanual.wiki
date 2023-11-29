@@ -37,7 +37,7 @@ ensure same is in site_config.json
 
 (3)~/frappe-bench$ bench setup nginx
 (4)/frappe-bench$ sudo service nginx start
-(5)~/frappe-bench$ **sudo service nginx reload**
+(5)~/frappe-bench$ sudo service nginx reload  <-- **donot forget**
 
 </pre>
 Ref:https://discuss.erpnext.com/t/certbot-auto-replaced-with-certbot/67692
