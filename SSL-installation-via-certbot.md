@@ -35,8 +35,8 @@ ensure same is in site_config.json
 "ssl_certificate":"/etc/letsencrypt/live/abc.xyz.com/fullchain.pem",
 "ssl_certificate_key":"/etc/letsencrypt/live/abc.xyz.com/privkey.pem"
 
-bench --site demo14.greycube.in set-config ssl_certificate <path>
-bench --site demo14.greycube.in set-config ssl_certificate_key <path>
+bench --site demo14.greycube.in set-config ssl_certificate `sslpath`
+bench --site demo14.greycube.in set-config ssl_certificate_key `keypath`
 
 (3)~/frappe-bench$ bench setup nginx
 (4)/frappe-bench$ sudo service nginx start
