@@ -38,6 +38,10 @@ ensure same is in site_config.json
 bench --site demo14.greycube.in set-config ssl_certificate `sslpath`
 bench --site demo14.greycube.in set-config ssl_certificate_key `keypath`
 
+(2.2) take backup of nginx
+/frappe-bench/config$ cp nginx.conf nginx.conf_mar_2
+
+
 (3)~/frappe-bench$ bench setup nginx
 (4)/frappe-bench$ sudo service nginx start
 (5)~/frappe-bench$ sudo service nginx reload  <-- **donot forget**
