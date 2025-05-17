@@ -15,7 +15,7 @@ cd /home/frappe/frappe-bench
 Above steps needs to be done if required for frappe,erpnext and stats
 
 ### update
-keep nawars github id/pwd handy
+keep nawars github id/pwd handy<br>
 run following command from bench folder
 ```
 bench update
@@ -25,7 +25,8 @@ bench --site site1.local clear-cache
 bench --site site1.local migrate
 bench build
 ```
-use `bench update --no-backup `--> if it keeps on failing due to inernet issue and you need to retry it. Basically you should complete it without any error
+use `bench update --no-backup `--> if it keeps on failing due to inernet issue and you need to retry it. <br>
+Basically you should complete it without any error
 
 ### restart your server
 ```
