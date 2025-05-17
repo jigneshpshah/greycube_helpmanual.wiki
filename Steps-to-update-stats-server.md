@@ -32,3 +32,6 @@ Basically you should complete it without any error
 ```
 sudo shutdown -r now
 ```
+### Login to site and go to help--> about and check stats version
+It should match https://github.com/ashish-greycube/stats/blob/main/stats/__init__.py<br>
+you require nawar github id to acces above github URL
