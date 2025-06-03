@@ -134,3 +134,31 @@ backup conf folder nginx and superviosr
 B] Get certificate : frappe user
 [c] Auto renewal
 ```
+
+[H] failure like below even when nginx is stopped
+```
+Performing the following challenges:
+http-01 challenge for nafess.etqantco.com
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Could not bind TCP port 80 because it is already in use by another process on
+this system (such as a web server). Please stop the program in question and then
+try again.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+(R)etry/(C)ancel: R
+Waiting for verification...
+Challenge failed for domain nafess.etqantco.com
+http-01 challenge for nafess.etqantco.com
+
+Certbot failed to authenticate some domains (authenticator: standalone). The Certificate Authority reported these problems:
+  Domain: nafess.etqantco.com
+  Type:   unauthorized
+  Detail: 5.189.177.84: Invalid response from https://nafess.etqantco.com/.well-known/acme-challenge/GXqs8lxdLpAjSLiRLFXR8JmvzM-ZO5p9rpxDyc1hMOA: 404
+
+Hint: The Certificate Authority failed to download the challenge files from the temporary standalone webserver started by Certbot on port 80. Ensure that the listed domains point to this machine and that it can accept inbound connections from the internet.
+```
+sol
+note the URL is https and not http
+```
+sudo certbot certonly --standalone --debug-challenges -v
+```
