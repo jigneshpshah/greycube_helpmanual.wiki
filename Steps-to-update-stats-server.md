@@ -20,6 +20,7 @@ run following command from bench folder
 ```
 bench update
 bench destroy-all-sessions
+bench set-config -g pause_scheduler 0
 bench --site site1.local enable-scheduler
 bench --site site1.local clear-cache
 bench --site site1.local migrate
