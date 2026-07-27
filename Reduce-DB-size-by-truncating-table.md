@@ -33,6 +33,12 @@ Order By TABLE_SIZE_in_MB desc
 truncate table `tabEmail Queue` ;
 truncate table `tabEmail Queue Recipient` ;
 truncate table `tabDeleted Document`;
+TRUNCATE TABLE `tabScheduled Job Log`;
+TRUNCATE TABLE `__global_search`;
+TRUNCATE TABLE `tabNotification Log`;
+TRUNCATE TABLE `tabAccess Log`;
+TRUNCATE TABLE `tabError Log`;
+
 
 alter table `tabEmail Queue` Engine=InnoDB; 
 alter table `tabEmail Queue Recipient` Engine=InnoDB;
